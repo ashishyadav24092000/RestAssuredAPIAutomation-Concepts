@@ -1,0 +1,30 @@
+{
+  "store": {
+    "book": [
+      {
+        "author": "Nigel Rees",
+        "category": "reference",
+        "price": 150.50,
+        "title": "Sayings of the Century"
+      },
+      {
+        "author": "Evelyn Waugh",
+        "category": "fiction",
+        "price": 100.00,
+        "title": "Sword of Honour"
+      },
+      {
+        "author": "Herman Melville",
+        "category": "fiction",
+        "price": 85.75,
+        "title": "Moby Dick"
+      },
+      {
+        "author": "J. R. R. Tolkien",
+        "category": "fantasy",
+        "price": 200.00,
+        "title": "The Lord of the Rings"
+      }
+    ]
+  }
+}

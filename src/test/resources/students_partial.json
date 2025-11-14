@@ -1,0 +1,13 @@
+{
+     "firstName": "John",
+     "lastName": "Butler",
+     "email": "john.butler@example.com",
+     "age": 22,
+     "courses": [
+       "java",
+       "Python",
+       "C++"
+     ],
+     "marks": 100,
+     "isActive": true
+}

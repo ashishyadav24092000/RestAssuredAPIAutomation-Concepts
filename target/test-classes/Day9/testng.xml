@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite0">
+  <test  name="Test">    <!-- thread-count is for parallel execution -->
+    <classes>
+    	  <class name="Day9.CreateUser"/>
+    	  <class name="Day9.GetUser"/>
+    	  <class name="Day9.UpdateUser"/>
+      <class name="Day9.DeleteUser"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+
+
+<!-- Here above all the methods are at same test level scope.
+That is, one test has all the different classes or basically 
+methods inside it. So the ITestContext object will be alive across all 4 test executions
+-->

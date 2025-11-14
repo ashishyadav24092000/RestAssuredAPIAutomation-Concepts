@@ -1,0 +1,36 @@
+# Maven target folder
+target/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# IntelliJ files (if someone opens project)
+.idea/
+*.iml
+
+# Java build files
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+logs/
+*.log
+
+# TestNG reports
+test-output/
+
+# Allure Reports
+allure-results/
+allure-report/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.tmp
+*.bak

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test  name="Test">    <!-- thread-count is for parallel execution -->
+    <classes>
+    	  <class name="Day9.CreateUser"/>
+    	 </classes>
+  </test>
+  <test name="Test1">
+  	<classes>
+    	 	<class name="Day9.GetUser"/>
+    	 </classes>
+  </test>
+    	 
+  <test name="Test2">
+  	<classes>
+    	 	<class name="Day9.UpdateUser"/>
+    	 </classes>
+  </test>
+    	 
+  <test name="Test3">
+  	<classes>
+    	 	<class name="Day9.DeleteUser"/>
+    	 </classes>
+  </test> 
+    
+   <!-- Test -->
+</suite> <!-- Suite -->
+
+
+
+<!-- Here above all the methods/classes are at different test level scope.
+That is, one test has only one classes or basically 
+methods inside it(say createuser). 
+So the ITestContext object will not be alive across all 4 test executions.
+To manage this we have to setAttributes and getAttributes or variables
+- at the suite level.
+
+For example:
+setting variable value at class level -> context.getSuite().setAttribute("user_id",id)
+and
+getting varibale value at class level -> context.getSuite().getAttribute("user_id")
+
+
+-->
